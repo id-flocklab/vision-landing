@@ -1,0 +1,610 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vision 360° | Monitoreo visual inteligente para industrias</title>
+    <meta
+      name="description"
+      content="Landing page de Vision 360° basada en el pitch deck: monitoreo visual inteligente, alertas en tiempo real, control operativo y métricas para operaciones industriales."
+    />
+    <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Lexend+Exa:wght@400;500;600;700&family=Lexend+Giga:wght@300;400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#contenido-principal">Saltar al contenido principal</a>
+
+    <div class="page-backdrop" aria-hidden="true">
+      <div class="page-backdrop__orb page-backdrop__orb--one"></div>
+      <div class="page-backdrop__orb page-backdrop__orb--two"></div>
+      <div class="page-backdrop__orb page-backdrop__orb--three"></div>
+      <div class="page-backdrop__grid"></div>
+    </div>
+
+    <header class="topbar">
+      <a class="brand" href="#inicio" aria-label="Ir al inicio">
+        <img src="./assets/vision360-logo.svg" alt="Vision 360°" />
+      </a>
+
+      <button
+        class="topbar__menu-toggle"
+        type="button"
+        aria-expanded="false"
+        aria-controls="main-navigation"
+      >
+        Menú
+      </button>
+
+      <div class="topbar__menu" data-menu-state="closed">
+        <nav class="topbar__nav" id="main-navigation" aria-label="Secciones principales">
+          <a href="#problema">Problema</a>
+          <a href="#solucion">Solución</a>
+          <a href="#plataforma">Plataforma</a>
+          <a href="#casos">Casos</a>
+          <a href="#industrias">Industrias</a>
+        </nav>
+
+        <a class="button button--ghost topbar__cta" href="#demo">Agendar demo</a>
+      </div>
+    </header>
+
+    <main id="contenido-principal">
+      <section class="hero section" id="inicio">
+        <div class="hero__content" data-reveal>
+          <p class="eyebrow">AI Industrial Monitoring</p>
+          <h1>Seguridad y control 360° para operaciones críticas.</h1>
+          <p class="hero__lede">
+            Vision 360° transforma la vigilancia constante en monitoreo por
+            excepción: detecta eventos relevantes, prioriza alertas y le da a tu
+            equipo contexto accionable en tiempo real.
+          </p>
+
+          <div class="hero__actions">
+            <a class="button" href="#demo">
+              Agendar demo de 15 min
+              <svg class="button__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a class="button button--secondary" href="#industrias"
+              >Ver industrias</a
+            >
+          </div>
+
+          <dl class="hero__stats">
+            <div class="stat-card">
+              <dt>Detección</dt>
+              <dd>En segundos</dd>
+            </div>
+            <div class="stat-card">
+              <dt>Cobertura</dt>
+              <dd>24 / 7 continua</dd>
+            </div>
+            <div class="stat-card">
+              <dt>Impacto</dt>
+              <dd>Menos riesgo, más foco</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero-orbit hero-orbit--one"></div>
+          <div class="hero-orbit hero-orbit--two"></div>
+          <div class="hero-stack">
+            <article class="product-panel product-panel--primary">
+              <div class="product-panel__label">
+                <span>Alertas que previenen</span>
+                <strong>en tiempo real</strong>
+              </div>
+              <div class="product-panel__event">
+                <span class="product-panel__severity">Alta prioridad</span>
+                <span>Acceso no autorizado detectado</span>
+                <strong>14:32</strong>
+              </div>
+              <img
+                src="./assets/alerts-dashboard.png"
+                alt="Panel de alertas de Vision 360°"
+              />
+            </article>
+
+            <article
+              class="product-panel product-panel--floating product-panel--control"
+            >
+              <div class="product-panel__label">
+                <span>Control 360°</span>
+                <strong>de la detección a la acción</strong>
+              </div>
+              <img
+                src="./assets/control-dashboard.png"
+                alt="Vista de control operativo de Vision 360°"
+              />
+            </article>
+
+            <article
+              class="product-panel product-panel--floating product-panel--metrics"
+            >
+              <div class="product-panel__label">
+                <span>Métricas actualizadas</span>
+                <strong>para prevenir mejor</strong>
+              </div>
+              <img
+                src="./assets/metrics-dashboard.png"
+                alt="Dashboard de métricas de Vision 360°"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="proof-strip" aria-label="Prueba operativa de Vision 360" data-reveal>
+        <div class="proof-strip__inner">
+          <div class="proof-strip__item">
+            <span>24 / 7</span>
+            <strong>Monitoreo continuo</strong>
+          </div>
+          <div class="proof-strip__item">
+            <span>CCTV existente</span>
+            <strong>Sin reemplazar infraestructura</strong>
+          </div>
+          <div class="proof-strip__item">
+            <span>Alertas trazables</span>
+            <strong>Evidencia para auditoría</strong>
+          </div>
+          <div class="proof-strip__item">
+            <span>Multiindustria</span>
+            <strong>Minería, agro, energía y O&amp;G</strong>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--problem" id="problema">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Inteligencia en tiempo real</p>
+          <h2>De la vigilancia constante a la acción por excepción.</h2>
+          <p>
+            Mirar cámaras todo el tiempo no escala. Vision 360° observa de
+            forma continua y reporta solo cuando importa actuar.
+          </p>
+        </div>
+
+        <div class="problem-grid">
+          <article class="problem-card problem-card--image" data-reveal>
+            <div class="problem-card__content">
+              <p class="problem-card__kicker">Monitoreo constante</p>
+              <h3>El modelo actual recarga al operador.</h3>
+              <p>
+                La observación manual continua exige atención permanente y
+                dispersa el foco operativo en tareas de bajo valor.
+              </p>
+            </div>
+            <img
+              src="./assets/monitoring-room.png"
+              alt="Operadora monitoreando múltiples pantallas"
+            />
+          </article>
+
+          <article class="problem-card" data-reveal>
+            <p class="problem-card__kicker">Tiempos ineficientes</p>
+            <h3>Responder tarde también es un costo.</h3>
+            <p>
+              La saturación del monitoreo humano deriva en alertas tardías,
+              cuellos de botella y pérdidas que podrían evitarse con detección
+              oportuna.
+            </p>
+            <div class="problem-card__pill">Respuesta más lenta</div>
+            <div class="problem-card__pill">Menor trazabilidad</div>
+            <div class="problem-card__pill">Más riesgo operativo</div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--solution" id="solucion">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Monitoreo inteligente</p>
+          <h2>Una nueva forma de trabajar para operaciones críticas.</h2>
+          <p>
+            Vision 360° observa continuamente, prioriza por severidad y le
+            entrega al equipo evidencia concreta para actuar rápido y con foco.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card" data-reveal>
+            <div class="principle-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <span class="principle-card__index">01</span>
+            <h3>Observa sin pausa</h3>
+            <p>
+              La IA monitorea de manera continua y detecta eventos según el caso
+              de uso definido.
+            </p>
+          </article>
+
+          <article class="principle-card" data-reveal>
+            <div class="principle-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
+            </div>
+            <span class="principle-card__index">02</span>
+            <h3>Eleva lo relevante</h3>
+            <p>
+              El operador interviene solamente cuando hay una alerta con
+              contexto, evidencia y prioridad.
+            </p>
+          </article>
+
+          <article class="principle-card" data-reveal>
+            <div class="principle-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <span class="principle-card__index">03</span>
+            <h3>Protege el foco</h3>
+            <p>
+              Los equipos ya no necesitan mirar cámaras todo el tiempo para
+              sostener cobertura.
+            </p>
+          </article>
+
+          <article class="principle-card" data-reveal>
+            <div class="principle-card__icon" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg>
+            </div>
+            <span class="principle-card__index">04</span>
+            <h3>Escala la reacción</h3>
+            <p>
+              Mejora la velocidad de respuesta, la consistencia operativa y la
+              capacidad de crecer sin multiplicar vigilancia humana.
+            </p>
+          </article>
+        </div>
+
+        <div class="ally-panel" data-reveal>
+          <div class="ally-panel__intro">
+            <p class="eyebrow">Vision 360° como aliado</p>
+            <h3>La plataforma convierte visión computacional en criterio operativo.</h3>
+          </div>
+
+          <div class="ally-panel__grid">
+            <article class="ally-pill">
+              Detecta incidentes con modelos de IA según el caso de uso.
+            </article>
+            <article class="ally-pill">
+              Permite gestionar el incidente y dejar trazabilidad.
+            </article>
+            <article class="ally-pill">
+              Reduce costos operativos y riesgos sin sumar monitoreo constante.
+            </article>
+            <article class="ally-pill">
+              Ofrece métricas que se convierten en indicadores clave para prevenir.
+            </article>
+            <article class="ally-pill">
+              Prioriza alertas por severidad y muestra evidencia para actuar rápido.
+            </article>
+            <article class="ally-pill">
+              Previene incidentes críticos antes de que escalen.
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--platform" id="plataforma">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Control 360°</p>
+          <h2>Del evento detectado a una acción trazable.</h2>
+          <p>
+            La plataforma integra alertas, contexto visual y métricas para que
+            cada incidente quede identificado, gestionado y medido.
+          </p>
+        </div>
+
+        <div class="platform-layout">
+          <article class="timeline-card" data-reveal>
+            <h3>¿Cómo funciona?</h3>
+            <ol class="timeline">
+              <li>
+                <span>01</span>
+                <div>
+                  <strong>Detecta</strong>
+                  <p>Identifica eventos críticos desde cámaras existentes.</p>
+                  <em>Output: evento visual con timestamp.</em>
+                </div>
+              </li>
+              <li>
+                <span>02</span>
+                <div>
+                  <strong>Prioriza</strong>
+                  <p>Ordena alertas por severidad, ubicación y recurrencia.</p>
+                  <em>Output: cola de incidentes accionables.</em>
+                </div>
+              </li>
+              <li>
+                <span>03</span>
+                <div>
+                  <strong>Asigna</strong>
+                  <p>Entrega contexto al responsable correcto sin ruido.</p>
+                  <em>Output: alerta con responsable y SLA.</em>
+                </div>
+              </li>
+              <li>
+                <span>04</span>
+                <div>
+                  <strong>Resuelve</strong>
+                  <p>Permite cerrar el incidente con evidencia y seguimiento.</p>
+                  <em>Output: acción registrada.</em>
+                </div>
+              </li>
+              <li>
+                <span>05</span>
+                <div>
+                  <strong>Audita</strong>
+                  <p>Transforma eventos históricos en métricas de prevención.</p>
+                  <em>Output: indicadores y trazabilidad.</em>
+                </div>
+              </li>
+            </ol>
+          </article>
+
+          <div class="platform-showcase">
+            <article class="showcase-card" data-reveal>
+              <div class="showcase-card__header">
+                <p>Alertas que previenen</p>
+                <strong>Incidentes en tiempo real</strong>
+              </div>
+              <img
+                src="./assets/alerts-dashboard.png"
+                alt="Panel de alertas con niveles de severidad"
+              />
+            </article>
+
+            <article class="showcase-card showcase-card--tilted" data-reveal>
+              <div class="showcase-card__header">
+                <p>Control operativo</p>
+                <strong>Contexto y evidencia</strong>
+              </div>
+              <img
+                src="./assets/control-dashboard.png"
+                alt="Panel de control con video y actividad"
+              />
+            </article>
+
+            <article class="showcase-card showcase-card--compact" data-reveal>
+              <div class="showcase-card__header">
+                <p>Métricas actualizadas</p>
+                <strong>Indicadores para prevenir</strong>
+              </div>
+              <img
+                src="./assets/metrics-dashboard.png"
+                alt="Dashboard con métricas y gráficos"
+              />
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--cases" id="casos">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Prevención y seguridad 360°</p>
+          <h2>Detectá antes. Respondé más rápido.</h2>
+          <p>
+            Aplicaciones concretas donde detectar antes cambia costos, seguridad
+            y continuidad operativa.
+          </p>
+        </div>
+
+        <div class="use-cases-grid">
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><polyline points="9 12 11 14 15 10"/></svg>
+            </div>
+            <h3>Gestión de Riesgos</h3>
+            <p>
+              Supervisión automática del uso de EPP y control de acceso a áreas
+              restringidas.
+            </p>
+          </article>
+
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.46 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3Z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+            </div>
+            <h3>Prevención de Accidentes</h3>
+            <p>
+              Monitoreo de zonas peligrosas para evitar ingresos no autorizados
+              a puntos de riesgo.
+            </p>
+          </article>
+
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14 14.76V3.5a2.5 2.5 0 0 0-5 0v11.26a4.5 4.5 0 1 0 5 0z"/></svg>
+            </div>
+            <h3>Detección de Anomalías Térmicas</h3>
+            <p>
+              Visión térmica para identificar sobrecalentamientos antes de una
+              falla crítica.
+            </p>
+          </article>
+
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 3z"/></svg>
+            </div>
+            <h3>Protección contra Siniestros</h3>
+            <p>
+              Detección temprana de focos de fuego y columnas de humo para
+              mitigar daños mayores.
+            </p>
+          </article>
+
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <h3>Vigilancia Autónoma</h3>
+            <p>
+              Supervisión constante de campos y plantas, incluso en horarios no
+              operativos.
+            </p>
+          </article>
+
+          <article class="use-case" data-reveal>
+            <div class="use-case__icon" aria-hidden="true">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3>Control de Intrusión 24/7</h3>
+            <p>
+              Alertas ante presencia no autorizada en áreas críticas con
+              monitoreo inteligente continuo.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section--industries" id="industrias">
+        <div class="section-heading" data-reveal>
+          <p class="eyebrow">Vision para industrias</p>
+          <h2>Adaptado a cada industria y cada riesgo.</h2>
+          <p>
+            La plataforma se configura para el entorno, el riesgo y el objetivo
+            operativo de cada vertical.
+          </p>
+        </div>
+
+        <div class="industries-grid">
+          <article class="industry-card" data-reveal>
+            <p class="industry-card__name">Minería</p>
+            <h3>Detección de colisiones y seguridad en detonaciones.</h3>
+            <ul class="industry-card__facts">
+              <li><span>Riesgo</span> Proximidad de maquinaria pesada.</li>
+              <li><span>Evento</span> Persona o vehículo en zona crítica.</li>
+              <li><span>Resultado</span> Menos paradas y mejor evidencia.</li>
+            </ul>
+            <p class="industry-card__benefit">
+              Evita paradas operativas por accidentes y reduce costos de seguros.
+            </p>
+          </article>
+
+          <article class="industry-card" data-reveal>
+            <p class="industry-card__name">Agro</p>
+            <h3>Pulverización inteligente y control de silos y guardado.</h3>
+            <ul class="industry-card__facts">
+              <li><span>Riesgo</span> Pérdida de stock o ingreso no autorizado.</li>
+              <li><span>Evento</span> Movimiento irregular en silos o campo.</li>
+              <li><span>Resultado</span> Menos merma y mejor cobertura rural.</li>
+            </ul>
+            <p class="industry-card__benefit">
+              Ahorro en insumos químicos y prevención de pérdida de stock.
+            </p>
+          </article>
+
+          <article class="industry-card" data-reveal>
+            <p class="industry-card__name">Oil &amp; Gas</p>
+            <h3>Detección de pérdidas o fugas y monitoreo térmico.</h3>
+            <ul class="industry-card__facts">
+              <li><span>Riesgo</span> Fuga, intrusión o anomalía térmica.</li>
+              <li><span>Evento</span> Cambio visual o temperatura fuera de rango.</li>
+              <li><span>Resultado</span> Respuesta temprana y menor exposición.</li>
+            </ul>
+            <p class="industry-card__benefit">
+              Prevención de pérdidas significativas y ahorro en reparaciones
+              críticas.
+            </p>
+          </article>
+
+          <article class="industry-card" data-reveal>
+            <p class="industry-card__name">Energía</p>
+            <h3>Vigilancia de perímetros y prevención de fallas térmicas.</h3>
+            <ul class="industry-card__facts">
+              <li><span>Riesgo</span> Falla crítica o acceso perimetral.</li>
+              <li><span>Evento</span> Intrusión, humo o sobrecalentamiento.</li>
+              <li><span>Resultado</span> Continuidad y protección de activos.</li>
+            </ul>
+            <p class="industry-card__benefit">
+              Prevención de la pérdida total de equipos críticos debido a
+              colapsos.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="closing section" id="demo">
+        <div class="closing__card" data-reveal>
+          <p class="eyebrow">Seguridad y control 360°</p>
+          <img
+            class="closing__logo"
+            src="./assets/vision360-logo.svg"
+            alt="Vision 360°"
+          />
+          <h2>Agendá una demo de 15 minutos y mirá Vision 360° en acción.</h2>
+          <p>
+            Reducí la carga de monitoreo, acelerá la respuesta ante incidentes
+            y prevení eventos críticos antes de que escalen.
+          </p>
+          <form class="contact-form" action="mailto:contacto@baamods.com" method="post" enctype="text/plain" data-demo-email="contacto@baamods.com" novalidate>
+            <label class="visually-hidden" for="contact-email">Tu email de trabajo</label>
+            <input
+              class="contact-form__input"
+              type="email"
+              id="contact-email"
+              name="email"
+              placeholder="Tu email de trabajo"
+              autocomplete="email"
+              required
+            />
+            <button class="button contact-form__submit" type="submit">
+              Agendar demo
+            </button>
+          </form>
+
+          <div class="closing__actions">
+            <a class="button button--ghost" href="#plataforma">Ver la plataforma</a>
+            <a class="button button--secondary" href="#industrias"
+              >Ver industrias</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <img src="./assets/vision360-logo.svg" alt="Vision 360°" class="footer__logo" />
+          <p class="footer__tagline">
+            Monitoreo visual inteligente para operaciones industriales que no
+            pueden esperar.
+          </p>
+        </div>
+
+        <nav class="footer__nav" aria-label="Navegación del footer">
+          <div class="footer__col">
+            <p class="footer__col-title">Producto</p>
+            <a href="#solucion">Solución</a>
+            <a href="#plataforma">Plataforma</a>
+            <a href="#casos">Casos de uso</a>
+          </div>
+          <div class="footer__col">
+            <p class="footer__col-title">Industrias</p>
+            <a href="#industrias">Minería</a>
+            <a href="#industrias">Agro</a>
+            <a href="#industrias">Oil &amp; Gas</a>
+            <a href="#industrias">Energía</a>
+          </div>
+        </nav>
+      </div>
+
+      <div class="footer__bottom">
+        <span>© <span id="year"></span> Vision 360°. Todos los derechos reservados.</span>
+      </div>
+    </footer>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
